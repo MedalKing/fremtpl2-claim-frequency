@@ -1,0 +1,46 @@
+{
+  "split": "grouped",
+  "seed": 42,
+  "data": {
+    "policies": 678013,
+    "train": 542543,
+    "test": 135470,
+    "gbm_fit": 488253,
+    "gbm_early_stopping": 54290,
+    "test_claims": 7268,
+    "test_exposure_years": 71561.8,
+    "observed_test_frequency": 0.10156
+  },
+  "mean_poisson_deviance": {
+    "null": 0.62833,
+    "glm": 0.5958,
+    "gbm": 0.57488
+  },
+  "d2_vs_null": {
+    "glm": 0.0518,
+    "gbm": 0.0851
+  },
+  "gbm_minus_glm_deviance": {
+    "point": -0.02092,
+    "bootstrap_95ci": [
+      -0.02299,
+      -0.01877
+    ],
+    "share_of_bootstrap_samples_gbm_better": 1.0
+  },
+  "gini": {
+    "glm": 0.2898,
+    "gbm": 0.3472
+  },
+  "predicted_vs_observed_claims": {
+    "glm": 0.9893,
+    "gbm": 0.9879
+  },
+  "gbm_best_iteration": 498,
+  "fit_seconds": {
+    "glm_s": 2.4,
+    "gbm_s": 3.5
+  },
+  "lift_top_vs_bottom_decile_observed_glm": 6.44,
+  "lift_top_vs_bottom_decile_observed_gbm": 8.57
+}
