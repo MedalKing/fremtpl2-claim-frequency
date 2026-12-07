@@ -49,3 +49,11 @@ python claim_frequency.py --seed 1        # -> results/grouped_seed1/
 ```
 
 All five runs take about 15 s each on 16 CPUs.
+
+## How this was built
+
+I built this with an AI coding agent under my direction. The numbers above are from the runs in `results/`, which the script writes.
+
+## Licence
+
+Code: [MIT](LICENSE). Data: freMTPL2freq from OpenML (CC0), downloaded by the command above. It isn't included in this repository.
