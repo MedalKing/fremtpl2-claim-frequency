@@ -15,7 +15,7 @@ The test set is 135,470 policies with 7,268 claims over 71.6k policy-years. It's
 | Predicted / observed claims, whole test set | – | 0.989 | 0.988 |
 
 - **The GBM is better on every measure.** Its deviance is 0.0209 lower. A 1,000-sample bootstrap of the test policies puts the 95 % interval at 0.0188–0.0230, and the GBM was better in every sample.
-- **Stable across splits:** with seeds 1, 2 and 3, D² is 5.2–5.4 % for the GLM and 8.5–8.7 % for the GBM, and the Gini is 0.280–0.289 and 0.337–0.345.
+- **Stable across splits:** with seeds 1, 2 and 3, D² is 5.2–5.4 % for the GLM and 8.5–8.7 % for the GBM, and the Gini is 0.280–0.290 and 0.337–0.345.
 - **Both are calibrated overall,** within 1.6 % of the observed claim count on every split.
 - **What this means in plain terms:** most of the variation in claim counts is noise. Even the better model explains under a tenth of the Poisson deviance, which is normal for claim frequency. The gain is in ranking risks: the GBM's top decile has about 8.6 times the claim frequency of its bottom decile, against 6.4 times for the GLM.
 
